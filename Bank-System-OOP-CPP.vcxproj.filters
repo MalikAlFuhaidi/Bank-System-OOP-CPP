@@ -13,6 +13,27 @@
       <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
       <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
     </Filter>
+    <Filter Include="Header Files\Core">
+      <UniqueIdentifier>{28b8af74-38ea-411e-9418-39e9f982dcf6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Libraries">
+      <UniqueIdentifier>{a4ccf2fe-7030-4806-9384-00965804b12b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Screens">
+      <UniqueIdentifier>{d15823c2-3f45-4a26-a5b5-92240a664961}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Screens\CurrencyScreen">
+      <UniqueIdentifier>{f7e9e173-d838-4ee8-a275-abae216e5e47}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Screens\ClientScreen">
+      <UniqueIdentifier>{d34125dd-9908-4549-a361-a2edad78c92c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Screens\TransactionsScreen">
+      <UniqueIdentifier>{cba9e0c4-9027-4cc8-b44b-fd2ff89b219f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Screens\UsersScreen">
+      <UniqueIdentifier>{29831314-a99b-474f-9079-c926c7b92fc1}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="Bank-System-OOP-CPP.cpp">
