@@ -1,0 +1,27 @@
+
+# Visual Studio temporary files
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build directories
+Debug/
+Release/
+x64/
+x86/
+
+# Visual Studio generated files
+ipch/
+*.VC.db
+*.VC.VC.opendb
+
+# Build output
+*.obj
+*.pdb
+*.ilk
+*.exe
+*.dll
+*.lib
+*.pch
