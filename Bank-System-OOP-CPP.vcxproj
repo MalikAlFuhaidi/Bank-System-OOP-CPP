@@ -130,10 +130,15 @@
     <ClCompile Include="Bank-System-OOP-CPP.cpp" />
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="ClsBankClients.h" />
     <ClInclude Include="clsDate.h" />
     <ClInclude Include="clsInputValidate.h" />
+    <ClInclude Include="ClsPerson.h" />
     <ClInclude Include="clsString.h" />
+    <ClInclude Include="clsUser.h" />
     <ClInclude Include="clsUtil.h" />
+    <ClInclude Include="Global.h" />
+    <ClInclude Include="InterfaceCommunication.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
