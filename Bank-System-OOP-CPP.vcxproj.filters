@@ -68,5 +68,8 @@
     <ClInclude Include="ClsBankClients.h">
       <Filter>Header Files\Core</Filter>
     </ClInclude>
+    <ClInclude Include="clsScreen.h">
+      <Filter>Header Files\Screens</Filter>
+    </ClInclude>
   </ItemGroup>
 </Project>
