@@ -133,11 +133,15 @@
     <ClInclude Include="clsAddNewClientScreen.h" />
     <ClInclude Include="ClsBankClients.h" />
     <ClInclude Include="clsClientListScreen.h" />
+    <ClInclude Include="clsCurrenciesCulculatorScreen.h" />
     <ClInclude Include="clsCurrency.h" />
+    <ClInclude Include="clsCurrencyScreen.h" />
+    <ClInclude Include="clsCurrnciesListScreen.h" />
     <ClInclude Include="clsDate.h" />
     <ClInclude Include="clsDeleteClientScreen.h" />
     <ClInclude Include="clsDepositScreen.h" />
     <ClInclude Include="clsFindClientScreen.h" />
+    <ClInclude Include="clsFindCurrencyscreen.h" />
     <ClInclude Include="clsInputValidate.h" />
     <ClInclude Include="ClsPerson.h" />
     <ClInclude Include="clsScreen.h" />
@@ -147,6 +151,7 @@
     <ClInclude Include="clsTransferLogLsitScreen.h" />
     <ClInclude Include="clsTransferScreen.h" />
     <ClInclude Include="clsUpdateClientScreen.h" />
+    <ClInclude Include="clsUpdateRateScreen.h" />
     <ClInclude Include="clsUser.h" />
     <ClInclude Include="clsUtil.h" />
     <ClInclude Include="clsWithdrawScreen.h" />
