@@ -65,7 +65,7 @@ The main application screen connects the different feature menus.
 
 Development is being completed in stages.
 
-Core components, the screen foundation, client management screens, and transaction screens have been migrated from the reference implementation. Currency and user management components are still pending. Full build, application integration, and testing will follow as development progresses.
+Core components, the screen foundation, client management screens, and transaction screens have been migrated from the reference implementation. Currency screens and user management components are still pending. Full build, application integration, and testing will follow as development progresses.
 
 | Component | Status |
 |---|---|
@@ -76,7 +76,7 @@ Core components, the screen foundation, client management screens, and transacti
 | Screen foundation | Migrated |
 | Client management screens | Migrated |
 | Transaction screens | Migrated |
-| Currency model | Planned |
+| Currency model | Migrated |
 | Currency screens | Planned |
 | User management screens | Planned |
 | Application integration | Planned |
