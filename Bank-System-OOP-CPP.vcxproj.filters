@@ -86,5 +86,23 @@
     <ClInclude Include="clsUpdateClientScreen.h">
       <Filter>Header Files\Screens\ClientScreen</Filter>
     </ClInclude>
+    <ClInclude Include="clsDepositScreen.h">
+      <Filter>Header Files\Screens\TransactionsScreen</Filter>
+    </ClInclude>
+    <ClInclude Include="clsWithdrawScreen.h">
+      <Filter>Header Files\Screens\TransactionsScreen</Filter>
+    </ClInclude>
+    <ClInclude Include="clsTransferScreen.h">
+      <Filter>Header Files\Screens\TransactionsScreen</Filter>
+    </ClInclude>
+    <ClInclude Include="clsTransferLogLsitScreen.h">
+      <Filter>Header Files\Screens\TransactionsScreen</Filter>
+    </ClInclude>
+    <ClInclude Include="clsTotalBalance.h">
+      <Filter>Header Files\Screens\TransactionsScreen</Filter>
+    </ClInclude>
+    <ClInclude Include="clsTransactionsScreen.h">
+      <Filter>Header Files\Screens\TransactionsScreen</Filter>
+    </ClInclude>
   </ItemGroup>
 </Project>
