@@ -130,6 +130,7 @@
     <ClCompile Include="Bank-System-OOP-CPP.cpp" />
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="ClsBankClients.h" />
     <ClInclude Include="clsDate.h" />
     <ClInclude Include="clsInputValidate.h" />
     <ClInclude Include="ClsPerson.h" />
