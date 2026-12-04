@@ -65,12 +65,14 @@ The main application screen connects the different feature menus.
 
 Development is being completed in stages.
 
+Core components have been migrated from the reference implementation. Full build and integration testing will follow after the remaining screens are added.
+
 | Component | Status |
 |---|---|
 | Repository initialization | Completed |
 | Visual Studio project structure and filters | Completed |
 | Utility libraries | Completed |
-| Core components | Planned |
+| Core components | Migrated |
 | Screen foundation | Planned |
 | Client management screens | Planned |
 | Currency model and screens | Planned |
