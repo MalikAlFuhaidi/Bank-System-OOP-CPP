@@ -44,6 +44,7 @@ Main system classes and shared application state:
 - `ClsPerson.h`
 - `ClsBankClients.h`
 - `clsUser.h`
+- `clsCurrency.h`
 
 ### Shared Application State
 
@@ -59,13 +60,13 @@ The user interface is divided into feature-based groups:
 - Transactions Screens.
 - User Screens.
 
-The main application screen connects the different feature menus.
+The reference implementation's main application screen connects the different feature menus. Application integration in the migrated project is still pending.
 
 ## Development Progress
 
 Development is being completed in stages.
 
-Core components, the screen foundation, client management screens, and transaction screens have been migrated from the reference implementation. Currency screens and user management components are still pending. Full build, application integration, and testing will follow as development progresses.
+Core components, including the currency model, the screen foundation, client management screens, and transaction screens have been migrated from the reference implementation. Currency screens and user management screens are still pending. Full application integration, build validation, and testing will follow as development progresses.
 
 | Component | Status |
 |---|---|
@@ -105,6 +106,8 @@ Examples:
 - `docs: update project development progress`
 
 ## Build and Run
+
+Note: Full application integration and build validation are still pending. The following steps describe the intended build and run workflow.
 
 1. Open the solution in Visual Studio 2022.
 2. Select the appropriate build configuration and platform.
