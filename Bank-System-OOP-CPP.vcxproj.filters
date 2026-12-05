@@ -83,5 +83,8 @@
     <ClInclude Include="clsFindClientScreen.h">
       <Filter>Header Files\Screens\ClientScreen</Filter>
     </ClInclude>
+    <ClInclude Include="clsUpdateClientScreen.h">
+      <Filter>Header Files\Screens\ClientScreen</Filter>
+    </ClInclude>
   </ItemGroup>
 </Project>
