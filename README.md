@@ -65,18 +65,19 @@ The main application screen connects the different feature menus.
 
 Development is being completed in stages.
 
-Core components have been migrated from the reference implementation. Full build and integration testing will follow after the remaining screens are added.
+Core components, the screen foundation, client management screens, and transaction screens have been migrated from the reference implementation. Currency and user management components are still pending. Full build, application integration, and testing will follow as development progresses.
 
 | Component | Status |
 |---|---|
 | Repository initialization | Completed |
 | Visual Studio project structure and filters | Completed |
-| Utility libraries | Completed |
+| Utility libraries | Migrated |
 | Core components | Migrated |
-| Screen foundation | Planned |
-| Client management screens | Planned |
-| Currency model and screens | Planned |
-| Transaction screens | Planned |
+| Screen foundation | Migrated |
+| Client management screens | Migrated |
+| Transaction screens | Migrated |
+| Currency model | Planned |
+| Currency screens | Planned |
 | User management screens | Planned |
 | Application integration | Planned |
 | Testing and bug fixes | Planned |
@@ -91,6 +92,8 @@ The project follows a feature-branch workflow.
 - `fix/*` — branches for bug fixes and code improvements.
 
 Feature branches are reviewed and merged into `develop` after validation.
+
+Each feature branch must include an updated README.md reflecting its development progress before its pull request is submitted.
 
 Conventional Commits are used to keep the project history clear and consistent.
 
