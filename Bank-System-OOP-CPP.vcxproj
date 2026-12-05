@@ -141,6 +141,7 @@
     <ClInclude Include="clsDeleteClientScreen.h" />
     <ClInclude Include="clsDepositScreen.h" />
     <ClInclude Include="clsFindClientScreen.h" />
+    <ClInclude Include="clsFindCurrencyscreen.h" />
     <ClInclude Include="clsInputValidate.h" />
     <ClInclude Include="ClsPerson.h" />
     <ClInclude Include="clsScreen.h" />
