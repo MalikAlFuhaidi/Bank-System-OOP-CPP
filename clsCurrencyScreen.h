@@ -7,10 +7,9 @@
 #include "clsScreen.h"
 #include "clsUtil.h"
 #include "clsInputValidate.h";
-//#include "clsMainScreen.h"
 #include "clsCurrnciesListScreen.h"
 #include "clsFindCurrencyscreen.h"
-//#include "clsUpdateRateScreen.h"
+#include "clsUpdateRateScreen.h"
 #include "clsCurrenciesCulculatorScreen.h"
 
 class clsCurrencyScreen : protected clsScreen
@@ -57,9 +56,9 @@ private:
 	static void _ShowUpdateCurrencyRate()
 	{
 
-		cout << "in Process...";
+		//cout << "in Process...";
 
-		//clsUpdateRateScreen::ShowUpateRateScreen();
+		clsUpdateRateScreen::ShowUpateRateScreen();
 	}
 
 	static void _ShowCurrencyCalculator()
