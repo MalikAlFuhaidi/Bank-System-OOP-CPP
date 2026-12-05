@@ -8,7 +8,7 @@
 #include "clsUtil.h"
 #include "clsInputValidate.h";
 //#include "clsMainScreen.h"
-//#include "clsCurrnciesListScreen.h"
+#include "clsCurrnciesListScreen.h"
 //#include "clsFindCurrencyscreen.h"
 //#include "clsUpdateRateScreen.h"
 #include "clsCurrenciesCulculatorScreen.h"
@@ -40,8 +40,8 @@ private:
 	static void _ShowListCurrncies()
 	{
 
-		 cout << "in Process...";
-		//clsCurrnciesListScreen::ShowCurrenciesListScreen();
+		 //cout << "in Process...";
+		clsCurrnciesListScreen::ShowCurrenciesListScreen();
 
 	}
 
