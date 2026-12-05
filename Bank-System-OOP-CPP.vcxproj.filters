@@ -101,5 +101,8 @@
     <ClInclude Include="clsTotalBalance.h">
       <Filter>Header Files\Screens\TransactionsScreen</Filter>
     </ClInclude>
+    <ClInclude Include="clsTransactionsScreen.h">
+      <Filter>Header Files\Screens\TransactionsScreen</Filter>
+    </ClInclude>
   </ItemGroup>
 </Project>
