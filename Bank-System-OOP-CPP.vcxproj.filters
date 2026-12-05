@@ -113,5 +113,8 @@
     <ClInclude Include="clsCurrencyScreen.h">
       <Filter>Header Files\Screens\CurrencyScreen</Filter>
     </ClInclude>
+    <ClInclude Include="clsCurrnciesListScreen.h">
+      <Filter>Header Files\Screens\CurrencyScreen</Filter>
+    </ClInclude>
   </ItemGroup>
 </Project>
