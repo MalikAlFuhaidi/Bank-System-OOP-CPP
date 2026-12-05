@@ -77,5 +77,8 @@
     <ClInclude Include="clsClientListScreen.h">
       <Filter>Header Files\Screens\ClientScreen</Filter>
     </ClInclude>
+    <ClInclude Include="clsDeleteClientScreen.h">
+      <Filter>Header Files\Screens\ClientScreen</Filter>
+    </ClInclude>
   </ItemGroup>
 </Project>

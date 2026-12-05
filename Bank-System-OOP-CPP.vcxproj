@@ -134,6 +134,7 @@
     <ClInclude Include="ClsBankClients.h" />
     <ClInclude Include="clsClientListScreen.h" />
     <ClInclude Include="clsDate.h" />
+    <ClInclude Include="clsDeleteClientScreen.h" />
     <ClInclude Include="clsInputValidate.h" />
     <ClInclude Include="ClsPerson.h" />
     <ClInclude Include="clsScreen.h" />
