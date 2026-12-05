@@ -141,6 +141,7 @@
     <ClInclude Include="ClsPerson.h" />
     <ClInclude Include="clsScreen.h" />
     <ClInclude Include="clsString.h" />
+    <ClInclude Include="clsTotalBalance.h" />
     <ClInclude Include="clsTransferLogLsitScreen.h" />
     <ClInclude Include="clsTransferScreen.h" />
     <ClInclude Include="clsUpdateClientScreen.h" />
