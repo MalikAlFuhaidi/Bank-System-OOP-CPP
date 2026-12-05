@@ -107,5 +107,8 @@
     <ClInclude Include="clsCurrency.h">
       <Filter>Header Files\Core</Filter>
     </ClInclude>
+    <ClInclude Include="clsCurrenciesCulculatorScreen.h">
+      <Filter>Header Files\Screens\CurrencyScreen</Filter>
+    </ClInclude>
   </ItemGroup>
 </Project>
