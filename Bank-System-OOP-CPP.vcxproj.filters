@@ -89,5 +89,8 @@
     <ClInclude Include="clsDepositScreen.h">
       <Filter>Header Files\Screens\TransactionsScreen</Filter>
     </ClInclude>
+    <ClInclude Include="clsWithdrawScreen.h">
+      <Filter>Header Files\Screens\TransactionsScreen</Filter>
+    </ClInclude>
   </ItemGroup>
 </Project>
