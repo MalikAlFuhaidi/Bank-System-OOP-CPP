@@ -146,5 +146,8 @@
     <ClInclude Include="clsManageUserScreen.h">
       <Filter>Header Files\Screens\UsersScreen</Filter>
     </ClInclude>
+    <ClInclude Include="clsLogoutScreen.h">
+      <Filter>Header Files\Screens\UsersScreen</Filter>
+    </ClInclude>
   </ItemGroup>
 </Project>
