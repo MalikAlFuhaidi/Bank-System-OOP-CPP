@@ -61,13 +61,13 @@ The user interface is divided into feature-based groups:
 - Transactions Screens.
 - User Screens (user management, login, logout, and login history).
 
-The main application screen has been migrated as `clsMainScreen.h`. Its integration with the login flow and other feature screens is still pending.
+The application entry point opens `clsLoginScreen`. After successful authentication, the login flow opens `clsMainScreen`. Feature-screen navigation and permission checks have been reviewed. Reading the sample data files (`Users.txt`, `Clients.txt`, and `Currencies.txt`) has been tested successfully. Full build validation and additional testing remain pending.
 
 ## Development Progress
 
 Development is being completed in stages.
 
-Core components, including the currency model, the screen foundation, the main application screen, client management screens, transaction screens, currency screens, and user management and authentication screens have been migrated from the reference implementation. Full application integration, build validation, and testing will follow as development progresses.
+Core components and feature screens have been migrated from the reference implementation. Application integration has been implemented: the application starts at the login screen, successful authentication opens the main menu, and feature navigation and permission checks have been reviewed. Reading the sample data files has been tested successfully. Build validation and further testing remain pending.
 
 | Component | Status |
 |---|---|
@@ -82,7 +82,7 @@ Core components, including the currency model, the screen foundation, the main a
 | Currency model | Migrated |
 | Currency screens | Migrated |
 | User management and authentication screens | Migrated |
-| Application integration | Planned |
+| Application integration | Completed |
 | Testing and bug fixes | Planned |
 
 ## Git Branching Strategy
