@@ -25,3 +25,5 @@ ipch/
 *.dll
 *.lib
 *.pch
+# Runtime login history
+LoginRegister.txt
