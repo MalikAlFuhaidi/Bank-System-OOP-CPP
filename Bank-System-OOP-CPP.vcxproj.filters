@@ -122,5 +122,29 @@
     <ClInclude Include="clsUpdateRateScreen.h">
       <Filter>Header Files\Screens\CurrencyScreen</Filter>
     </ClInclude>
+    <ClInclude Include="clsAddNewUserScreen.h">
+      <Filter>Header Files\Screens\UsersScreen</Filter>
+    </ClInclude>
+    <ClInclude Include="clsDeleteUserScreen.h">
+      <Filter>Header Files\Screens\UsersScreen</Filter>
+    </ClInclude>
+    <ClInclude Include="clsFinedUserScreen.h">
+      <Filter>Header Files\Screens\UsersScreen</Filter>
+    </ClInclude>
+    <ClInclude Include="clsUpdateUserScreen.h">
+      <Filter>Header Files\Screens\UsersScreen</Filter>
+    </ClInclude>
+    <ClInclude Include="clsUserListScreen.h">
+      <Filter>Header Files\Screens\UsersScreen</Filter>
+    </ClInclude>
+    <ClInclude Include="clsLoginRegister.h">
+      <Filter>Header Files\Screens\UsersScreen</Filter>
+    </ClInclude>
+    <ClInclude Include="clsLoginScreen.h">
+      <Filter>Header Files\Screens\UsersScreen</Filter>
+    </ClInclude>
+    <ClInclude Include="clsManageUserScreen.h">
+      <Filter>Header Files\Screens\UsersScreen</Filter>
+    </ClInclude>
   </ItemGroup>
 </Project>
