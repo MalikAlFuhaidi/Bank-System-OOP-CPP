@@ -125,5 +125,8 @@
     <ClInclude Include="clsAddNewUserScreen.h">
       <Filter>Header Files\Screens\UsersScreen</Filter>
     </ClInclude>
+    <ClInclude Include="clsDeleteUserScreen.h">
+      <Filter>Header Files\Screens\UsersScreen</Filter>
+    </ClInclude>
   </ItemGroup>
 </Project>
