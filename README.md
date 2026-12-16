@@ -58,7 +58,7 @@ The user interface is divided into feature-based groups:
 - Client Screens.
 - Currency Screens.
 - Transactions Screens.
-- User Screens.
+- User Screens (user management, login, logout, and login history).
 
 The reference implementation's main application screen connects the different feature menus. Application integration in the migrated project is still pending.
 
@@ -66,7 +66,7 @@ The reference implementation's main application screen connects the different fe
 
 Development is being completed in stages.
 
-Core components, including the currency model, the screen foundation, client management screens, transaction screens, currency screens, and user management screens have been migrated from the reference implementation. Full application integration, build validation, and testing will follow as development progresses.
+Core components, including the currency model, the screen foundation, client management screens, transaction screens, currency screens, and user management and authentication screens have been migrated from the reference implementation. Full application integration, build validation, and testing will follow as development progresses.
 
 | Component | Status |
 |---|---|
@@ -79,7 +79,7 @@ Core components, including the currency model, the screen foundation, client man
 | Transaction screens | Migrated |
 | Currency model | Migrated |
 | Currency screens | Migrated |
-| User management screens | Migrated |
+| User management and authentication screens | Migrated |
 | Application integration | Planned |
 | Testing and bug fixes | Planned |
 
