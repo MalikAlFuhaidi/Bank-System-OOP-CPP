@@ -134,5 +134,8 @@
     <ClInclude Include="clsUpdateUserScreen.h">
       <Filter>Header Files\Screens\UsersScreen</Filter>
     </ClInclude>
+    <ClInclude Include="clsUserListScreen.h">
+      <Filter>Header Files\Screens\UsersScreen</Filter>
+    </ClInclude>
   </ItemGroup>
 </Project>
