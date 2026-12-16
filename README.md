@@ -66,7 +66,7 @@ The reference implementation's main application screen connects the different fe
 
 Development is being completed in stages.
 
-Core components, including the currency model, the screen foundation, client management screens, transaction screens, and currency screens have been migrated from the reference implementation. User management screens are still pending. Full application integration, build validation, and testing will follow as development progresses.
+Core components, including the currency model, the screen foundation, client management screens, transaction screens, currency screens, and user management screens have been migrated from the reference implementation. Full application integration, build validation, and testing will follow as development progresses.
 
 | Component | Status |
 |---|---|
@@ -79,7 +79,7 @@ Core components, including the currency model, the screen foundation, client man
 | Transaction screens | Migrated |
 | Currency model | Migrated |
 | Currency screens | Migrated |
-| User management screens | Planned |
+| User management screens | Migrated |
 | Application integration | Planned |
 | Testing and bug fixes | Planned |
 
