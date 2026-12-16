@@ -122,5 +122,8 @@
     <ClInclude Include="clsUpdateRateScreen.h">
       <Filter>Header Files\Screens\CurrencyScreen</Filter>
     </ClInclude>
+    <ClInclude Include="clsAddNewUserScreen.h">
+      <Filter>Header Files\Screens\UsersScreen</Filter>
+    </ClInclude>
   </ItemGroup>
 </Project>

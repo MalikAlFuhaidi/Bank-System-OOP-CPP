@@ -131,6 +131,7 @@
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="clsAddNewClientScreen.h" />
+    <ClInclude Include="clsAddNewUserScreen.h" />
     <ClInclude Include="ClsBankClients.h" />
     <ClInclude Include="clsClientListScreen.h" />
     <ClInclude Include="clsCurrenciesCulculatorScreen.h" />
