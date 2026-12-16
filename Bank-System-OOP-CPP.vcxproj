@@ -148,6 +148,7 @@
     <ClInclude Include="clsInputValidate.h" />
     <ClInclude Include="clsLoginRegister.h" />
     <ClInclude Include="clsLoginScreen.h" />
+    <ClInclude Include="clsLogoutScreen.h" />
     <ClInclude Include="clsManageUserScreen.h" />
     <ClInclude Include="ClsPerson.h" />
     <ClInclude Include="clsScreen.h" />
