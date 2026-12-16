@@ -1,10 +1,11 @@
 #include <iostream>
+#include "clsLoginScreen.h"
 
 using namespace std;
 
 int main()
 {
-    cout << "Banck System\n";
+    clsLoginScreen::ShowLoginScreen();
 
     return 0;
 }
